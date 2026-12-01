@@ -21,8 +21,9 @@ featured_icon = "images/icons/computer.svg"
 {{< /dec-text >}}
 
 {{< block class="w-60">}}
-Não importa qual a sua necessidade, se você tem um pequeno negócio, nós
-podemos encontrar a melhor solução para a sua demanda.
+Não importa qual a sua necessidade, se você tem um pequeno negócio ou é um
+profissional liberal, nós vamos encontrar a melhor solução para a sua
+demanda.
 {{< /block >}}
 
 {{< emphasis-grid "eg-opcoes.toml" >}}
