@@ -3,6 +3,22 @@ image = "case1.jpg"
 title = "Débora Aline"
 content = """
   <p class="p-mono">Janeiro de 2024</p>
+  <p>
+  Eu precisava de um setup versátil que atendesse tanto minhas necessidades de
+  trabalho como designer gráfico quanto minha vontade de ter um pc gamer.
+  Apesar de usar computador desde pequena, eu me sentia perdida: não sabia que
+  componentes escolher nem que especificações buscar, o que causava muita
+  paralisia por análise. Outra barreira seria a montagem quando as peças
+  chegassem, se eu conseguisse escolher alguma.
+  </p>
+  <p>
+  Vitor escutou minhas demandas e tirou todas minhas dúvidas, até mesmo as mais
+  bobas. O que mais gostei foi do quanto ele é organizado e metódico: a tabela
+  que ele elaborou para mim, com as opções e valor de investimento, simplificou
+  todo o processo de decisão. É uma consultoria completa: ele não só entregou o
+  que eu estava buscando, como também me fez entender a função de cada
+  componente e a intenção por trás de cada escolha.
+  </p>
 """
 
 [[items]]
