@@ -53,7 +53,7 @@
             </div>
           {{ end }}
 
-          <div class="w-100 mw6 overflow-y-auto ph3">
+          <div class="w-100 mw6 carousel-text ph3">
             {{ if $item.title }}
               <h3>{{ $item.title }}</h3>
             {{ end }}
@@ -92,6 +92,16 @@
 
 .carousel-img {
   cursor: zoom-in;
+}
+
+.carousel-text {
+  max-height: calc(90vh / 2 - var(--nav-height));
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  cursor: auto;
+  scrollbar-width: thin;
 }
 
 .carousel-nav {
@@ -232,6 +242,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const onDragStart = (e) => {
     if (e.type === 'mousedown' && e.button !== 0) return;
+    if (e.target.closest('.carousel-text')) return;
     isDragging = true;
     movedBeyondTap = false;
     startX = getClientX(e);
